@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Food</title>
+  <link rel="stylesheet" href="request1.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <img src="fb.jpg" alt="Logo" class="logo">
+    <h1 class="brand">FoodBank</h1>
+    <nav>
+      <a href="login.html">🏠︎Home</a>
+      <a href="donate1.html">🤝Donated list</a>
+      <a href="request1.html" class="active">🤌🏻Requested list</a>
+      <a href="notification.html" class="active notif-link">
+        🔔 <span id="notifBadge" class="badge"></span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Counter -->
+    <div class="card counter">
+      <h2>Total Requests: <span id="requestCount">0</span></h2>
+    </div>
+
+    <!-- Request Form -->
+    <div class="card">
+      <h2>Request Food</h2>
+      <form id="requestForm">
+        <label>Food Type:</label>
+        <select>
+          <option> Veg</option>
+          <option>Non Veg</option>
+        </select><br/>
+
+        <label>Quantity</label>
+        <input type="text" id="rQuantity" required>
+
+        <label>Needed By Date</label>
+        <input type="date" id="neededDate" required>
+
+        <label>Delivery Location</label>
+        <input type="text" id="delivery" required>
+
+        <button type="submit">Submit Request</button>
+      </form>
+    </div>
+
+    <!-- Request List -->
+    <div class="card">
+      <h2>Requested List</h2>
+      <ul id="requestList"></ul>
+    </div>
+  </div>
+
+  <script src="request1.js"></script>
+</body>
+</html>
+
